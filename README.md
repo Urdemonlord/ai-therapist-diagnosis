@@ -37,3 +37,7 @@ MAKEFUN_OUTPUT_DIR=<dir> node main.ts
 ```
 
 Writes `entry.txt` (UTF-8, 119 characters, one line) into the output dir.
+
+Before writing, `main.ts` validates its own line and fails loudly instead
+of writing an invalid entry: the line must be non-empty, a single line,
+and 1-200 code points (this entry: 119).
